@@ -18,5 +18,5 @@
   - Using PhASAR as a library (TBA)
 - [Coding Conventions](./Coding-Conventions)
 - [Contributing to PhASAR](./Contributing-to-PhASAR)
-- [Error and bug reporting](./Errors-and-Bug-Reporting)
+- [Errors and bug reporting](./Errors-and-Bug-Reporting)
 - [OS Support](./OS-Support)
