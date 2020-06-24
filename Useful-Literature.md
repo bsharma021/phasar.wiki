@@ -1,0 +1,39 @@
+### How to use this material
+
+This list of literature is intended to serve as an entry point for interested users. Before writing a data-flow analysis using solver X, you may wish to read the accompanying material, depending on your background.
+
+### Talks on PhASAR
+
+* [Static Analysis with SOOT and PhASAR](http://phasar.org/wp-content/uploads/2020/06/20200615-SOAP-Phasar-and-Soot.pdf)
+
+### Papers on PhASAR
+
+* [PhASAR: An Inter-Procedural Static Analysis Framework for C/C++ (online version)](https://link.springer.com/chapter/10.1007/978-3-030-17465-1_22)
+* [PhASAR: An Inter-Procedural Static Analysis Framework for C/C++ (pdf version)](https://link.springer.com/content/pdf/10.1007%2F978-3-030-17465-1_22.pdf)
+* [Know Your Analysis: How Instrumentation Aids Understanding Static Analysis](https://dl.acm.org/citation.cfm?id=3329965)
+* [Know Your Analysis: How Instrumentation Aids Understanding Static Analysis (preprint)](http://it-schubert.com/wp-content/uploads/2019/05/slhb19-instrumenting-sa.pdf)
+
+### IFDS/IDE
+
+* [Precise interprocedural dataflow analysis via graph reachability](https://research.cs.wisc.edu/wpis/papers/popl95.pdf)
+* [Precise interprocedural dataflow analysis with applications to constant propagation](http://research.cs.wisc.edu/wpis/papers/tapsoft95.pdf)
+* [Practical extensions to the IFDS algorithm](http://cormack.uwaterloo.ca/~olhotak/pubs/cc10.pdf)
+
+### WPDS (currently under development in PhASAR)
+
+* [Weighted Pushdown Systems and their Application to Interprocedural Dataflow Analysis](http://pages.cs.wisc.edu/~jha/jha-papers/model-checking/SAS_2003.pdf)
+* [Improving Pushdown Systems Model Checking](http://research.cs.wisc.edu/wpis/papers/cav06-fwpds.pdf)
+* [Extended Weighted Pushdown Systems](http://research.cs.wisc.edu/wpis/papers/cav05-ewpds.pdf)
+
+### Monotone Framework
+
+* [Monotone data flow analysis frameworks](https://www.cs.indiana.edu/~achauhan/Teaching/B629/2006-Fall/CourseMaterial/1977-acta-kam-monotone.pdf)
+
+### Call-string versus summary-based approach (for inter-procedural analysis)
+
+* [Two approaches to interprocedural data flow analysis](https://www.cmi.ac.in/~madhavan/courses/program-analysis-2011/papers/sharir-pnueli-interproc-analysis-1981.pdf)
+
+### Text books on program/data-flow analysis
+
+* [Principles of program analysis](https://www.springer.com/de/book/9783540654100)
+* [Data Flow Analysis: Theory and Practice](https://www.crcpress.com/Data-Flow-Analysis-Theory-and-Practice/Khedker-Sanyal-Sathe/p/book/9780849328800)
